@@ -1,0 +1,12 @@
+# Python virtual environments
+.venv/
+venv/
+mp_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated logs and evidence
+cheating_log.csv
+evidence/
